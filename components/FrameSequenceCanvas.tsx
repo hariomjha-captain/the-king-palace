@@ -189,9 +189,8 @@ export default function FrameSequenceCanvas({
     if (!canvas) return;
 
     const resize = () => {
-      const parent = canvas.parentElement;
-      const width = parent ? parent.clientWidth : window.innerWidth;
-      const height = parent ? parent.clientHeight : window.innerHeight;
+      const width = window.innerWidth;
+      const height = window.innerHeight;
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
 
       canvas.width = Math.max(1, Math.floor(width * dpr));

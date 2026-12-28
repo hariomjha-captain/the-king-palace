@@ -4,10 +4,10 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 
 const NAV_ITEMS = [
-  { label: "Estate", href: "#estate", mobile: false },
-  { label: "Architecture", href: "#architecture", mobile: false },
-  { label: "Gallery", href: "#gallery", mobile: false },
-  { label: "Inquire", href: "#inquire", mobile: true },
+  { label: "Overview", href: "#overview", mobile: false },
+  { label: "Dining", href: "#dining", mobile: false },
+  { label: "Amenities", href: "#amenities", mobile: false },
+  { label: "Visit", href: "#visit", mobile: true },
 ] as const;
 
 export default function HeroOverlay() {
@@ -39,7 +39,7 @@ export default function HeroOverlay() {
         <Link
           href="/"
           className="flex items-center gap-3 text-white/95 transition-opacity duration-300 hover:opacity-80"
-          aria-label="The King Palace Home"
+          aria-label="The Golden King Palace Home"
         >
           <svg
             viewBox="0 0 28 28"
@@ -53,8 +53,8 @@ export default function HeroOverlay() {
             <path d="M14 7L21 14L14 21L7 14L14 7Z" />
             <circle cx="14" cy="14" r="1.25" fill="currentColor" stroke="none" />
           </svg>
-          <span className="font-serif text-[13px] tracking-[0.26em] uppercase sm:text-sm">
-            The King Palace
+          <span className="font-serif text-[12px] tracking-[0.22em] uppercase sm:text-sm sm:tracking-[0.26em]">
+            The Golden King Palace
           </span>
         </Link>
 

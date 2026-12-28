@@ -77,7 +77,9 @@ export default function ProgressNav({
 
   return (
     <aside
-      className="fixed top-1/2 right-4 z-30 hidden -translate-y-1/2 flex-col items-end gap-4 sm:right-6 md:flex lg:right-8"
+      className={`fixed top-1/2 right-4 z-30 hidden -translate-y-1/2 flex-col items-end gap-4 transition-opacity duration-500 sm:right-6 md:flex lg:right-8 ${
+        progress >= 0.995 ? "pointer-events-none opacity-0" : "opacity-100"
+      }`}
       aria-label="Room progress navigation"
     >
       {/* Vertical track showing overall scroll progress */}

@@ -3,6 +3,7 @@ import CustomCursor from "@/components/CustomCursor";
 import FrameSequenceCanvas from "@/components/FrameSequenceCanvas";
 import HeroOverlay from "@/components/HeroOverlay";
 import InteriorOverlays from "@/components/InteriorOverlays";
+import PlaceDetailsSection from "@/components/PlaceDetailsSection";
 import ProgressNav from "@/components/ProgressNav";
 
 const TOTAL_FRAMES = 384;
@@ -27,6 +28,7 @@ export default function Home() {
         preloadCount={150}
         scrollDistance={SCROLL_DISTANCE}
       />
+      <PlaceDetailsSection />
     </main>
   );
 }

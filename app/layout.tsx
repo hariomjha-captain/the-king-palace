@@ -14,8 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "The King Palace",
-  description: "An interactive scroll-driven architectural walkthrough of The King Palace.",
+  title: "The Golden King Palace — Garautha",
+  description:
+    "The Golden King Palace in Garautha, Uttar Pradesh 284202. Vegetarian restaurant open daily 10 AM – 11 PM with dine-in, takeaway, and drive-through service.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
