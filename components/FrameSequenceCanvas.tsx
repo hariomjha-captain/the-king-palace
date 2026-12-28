@@ -95,7 +95,7 @@ async function runWithConcurrency(
 export default function FrameSequenceCanvas({
   totalFrames = 384,
   preloadCount = 150,
-  basePath = "/frames",
+  basePath = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/frames`,
   filePrefix = "frame_",
   fileExtension = ".jpg",
   padLength = 4,

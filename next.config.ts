@@ -1,9 +1,20 @@
 import type { NextConfig } from "next";
 
+const isGitHubPages = process.env.GITHUB_PAGES === "true";
+const basePath = isGitHubPages ? "/the-king-palace" : "";
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  ...(isGitHubPages
+    ? {
+        output: "export",
+        basePath,
+        images: { unoptimized: true },
+        env: { NEXT_PUBLIC_BASE_PATH: basePath },
+      }
+    : {
+        cacheComponents: true,
+        partialPrefetching: true,
+      }),
   turbopack: {
     rules: {
       "*.css": {
